@@ -1,8 +1,8 @@
 # EXP-12 -PROJECT: Face Detection with Haar Cascades
 
-## Name: ELAKYA L
+## Name: JAYA SURYA R
 
-## Reg No: 212225230066
+## Reg No: 212225230114
 
 ## Aim
 
